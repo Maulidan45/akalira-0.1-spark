@@ -1,0 +1,79 @@
+{
+  "name": "8b-Q4-draft",
+  "base": "Qwen3-8B-Q4_K_M.gguf",
+  "threads": 2,
+  "context": 4096,
+  "cache_type": "q8_0",
+  "repack": false,
+  "spec": "draft-simple",
+  "draft": "Qwen3-0.6B-Q8_0.gguf",
+  "draft_threads": 1,
+  "draft_max": 5,
+  "base_only": false,
+  "tests": [
+    {
+      "prompt": "Apa itu API? Jelaskan dalam 3 kalimat.",
+      "max_tokens": 64,
+      "text": "API (Application Programming Interface) adalah antarmuka yang memungkinkan dua program berkomunikasi dan berbagi data. API menyediakan fungsi atau metode yang dapat digunakan oleh pengembang untuk mengakses fitur atau data dari suatu layanan tanpa perlu memah",
+      "ttft_s": 4.704884961000062,
+      "elapsed_s": 48.575565560999166,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 57,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 4698.022,
+        "prompt_per_token_ms": 82.42143859649123,
+        "prompt_per_second": 12.132765661804052,
+        "predicted_n": 64,
+        "predicted_ms": 43871.382,
+        "predicted_per_token_ms": 696.3711428571428,
+        "predicted_per_second": 1.4360158519738448,
+        "draft_n": 99,
+        "draft_n_accepted": 43
+      }
+    },
+    {
+      "prompt": "Tuliskan langkah pencarian biner dalam pseudocode singkat.",
+      "max_tokens": 80,
+      "text": "Berikut adalah pseudocode singkat untuk pencarian biner (binary search):\n\n```\nFungsi binarySearch(arr, target):\n    low = 0\n    high = panjang(arr) - 1\n\n    Sementara low <= high:\n        mid = (low + high) // 2\n\n        Jika arr[mid] == target:\n            Kembalikan mid\n",
+      "ttft_s": 5.06552184300017,
+      "elapsed_s": 76.23052872399967,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 59,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59,
+        "prompt_ms": 5023.529,
+        "prompt_per_token_ms": 85.1445593220339,
+        "prompt_per_second": 11.744731641839829,
+        "predicted_n": 80,
+        "predicted_ms": 71160.056,
+        "predicted_per_token_ms": 900.7602025316455,
+        "predicted_per_second": 1.1101733815386543,
+        "draft_n": 112,
+        "draft_n_accepted": 56
+      }
+    }
+  ],
+  "mcq": {},
+  "startup_s": 16.26203301500027,
+  "adapter_loaded": true,
+  "auth": "PASS",
+  "peak_RSS_MiB": 6117.80078125,
+  "complete": true
+}

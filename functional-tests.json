@@ -1,0 +1,121 @@
+{
+  "vlsm": {
+    "checks": {
+      "/26": true,
+      "255.255.255.192": true,
+      "192.168.1.0": true,
+      "192.168.1.63": true,
+      "192.168.1.1 – 192.168.1.62": true,
+      "/28": true,
+      "255.255.255.240": true,
+      "192.168.1.64": true,
+      "192.168.1.79": true,
+      "192.168.1.65 – 192.168.1.78": true
+    },
+    "completion_tokens": 1029,
+    "finish_reason": "stop",
+    "seconds": 699.2089609459999,
+    "passed": true
+  },
+  "coding": {
+    "prompt": "Buat fungsi Python bernama is_prime yang mengembalikan True untuk bilangan prima, False untuk selainnya. Berikan kode saja.",
+    "code": "def is_prime(n):\n    if n <= 1:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return False\n    return True\n",
+    "cases": [
+      {
+        "n": -10,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": -1,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 0,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 1,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 2,
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "n": 3,
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "n": 4,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 17,
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "n": 25,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 49,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 97,
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "n": 121,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "n": 997,
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "n": 1001,
+        "expected": false,
+        "actual": false,
+        "pass": true
+      }
+    ],
+    "passed": 14,
+    "total": 14
+  },
+  "arithmetic": {
+    "output": "Untuk mengetahui jumlah bayar, kita perlu menghitung total harga produk sebelum diskon, kemudian mengurangi dengan potongan diskon.\n\n### Diketahui:\n- Harga per produk = Rp42.500\n- Jumlah produk = 7\n- Potongan diskon = Rp18.000\n\n---\n\n### Langkah 1: Hitung total harga sebelum diskon\n$$\n\\text{Total harga} = \\text{Harga per produk} \\times \\text{Jumlah produk}\n$$\n$$\n\\text{Total harga} = 42.500 \\times 7 = 297.500\n$$\n\n---\n\n### Langkah 2: Kurangi dengan potongan diskon\n$$\n\\text{Jumlah bayar} = \\text{Total harga} - \\text{Potongan diskon}\n$$\n$$\n\\text{Jumlah bayar} = 297.500 - 18.000 = 279.500\n$$\n\n---\n\n### Jawaban:\n**Jumlah bayar = Rp279.500**",
+    "expected_rupiah": 279500,
+    "contains_expected": true,
+    "finish_reason": "stop",
+    "completion_tokens": 258,
+    "elapsed_s": 222.4863082610009,
+    "passed": true
+  }
+}

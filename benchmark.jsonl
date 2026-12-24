@@ -1,0 +1,24 @@
+{"prompt": "25% dari 80 berapa?", "choices": ["15", "20", "25", "200"], "correct": "B"}
+{"prompt": "Harga Rp160.000 diskon 25%. Harga akhirnya?", "choices": ["Rp160.000", "Rp40.000", "Rp120.000", "Rp100.000"], "correct": "C"}
+{"prompt": "9 × 7 + 2 = ?", "choices": ["65", "81", "56", "63"], "correct": "A"}
+{"prompt": "40% dari 90 = ?", "choices": ["30", "45", "40", "36"], "correct": "D"}
+{"prompt": "Beli 4 buku seharga Rp12.000 per buku, total?", "choices": ["Rp48.000", "Rp36.000", "Rp16.000", "Rp40.000"], "correct": "A"}
+{"prompt": "Desimal yang paling besar?", "choices": ["0,09", "0,82", "0,8", "0,082"], "correct": "B"}
+{"prompt": "Rp100.000 dikurangi Rp35.000, lalu ditambah Rp15.000. Hasil?", "choices": ["Rp50.000", "Rp70.000", "Rp80.000", "Rp90.000"], "correct": "C"}
+{"prompt": "12% dari 250 = ?", "choices": ["25", "32", "20", "30"], "correct": "D"}
+{"prompt": "Jika 5 unit harganya Rp75.000, harga satu unit?", "choices": ["Rp15.000", "Rp10.000", "Rp12.000", "Rp20.000"], "correct": "A"}
+{"prompt": "3/4 sama dengan berapa persen?", "choices": ["50%", "75%", "25%", "34%"], "correct": "B"}
+{"prompt": "Semua burung adalah hewan. Merpati adalah burung. Maka merpati adalah?", "choices": ["Tumbuhan", "Benda mati", "Hewan", "Ikan"], "correct": "C"}
+{"prompt": "Bima sampai sebelum Dita, Dita sampai sebelum Rani. Siapa paling akhir?", "choices": ["Bima", "Dita", "Tidak bisa diketahui", "Rani"], "correct": "D"}
+{"prompt": "Proses tumbuhan membuat gula dengan energi cahaya disebut?", "choices": ["Fotosintesis", "Respirasi", "Evaporasi", "Kondensasi"], "correct": "A"}
+{"prompt": "Air membeku pada suhu berapa pada tekanan standar?", "choices": ["100°C", "0°C", "50°C", "10°C"], "correct": "B"}
+{"prompt": "Data dari statistik resmi yang dipublikasikan pihak lain disebut?", "choices": ["Data primer", "Data eksperimen sendiri", "Data sekunder", "Data fiktif"], "correct": "C"}
+{"prompt": "Laba adalah?", "choices": ["Semua utang", "Jumlah pelanggan", "Total omzet", "Pendapatan dikurangi biaya"], "correct": "D"}
+{"prompt": "Terjemah yang benar untuk \"Thank you for your help\"?", "choices": ["Terima kasih atas bantuanmu.", "Maaf saya terlambat.", "Selamat malam.", "Sampai besok."], "correct": "A"}
+{"prompt": "Yang paling aman jika diminta OTP oleh orang asing?", "choices": ["Kirim OTP", "Jangan bagikan OTP", "Kirim PIN juga", "Klik tautannya"], "correct": "B"}
+{"prompt": "APIs biasanya berguna untuk apa?", "choices": ["Memperbaiki kabel listrik", "Mengganti perangkat keras", "Menghubungkan aplikasi untuk bertukar data", "Menghapus semua file"], "correct": "C"}
+{"prompt": "Jika model AI tidak memiliki akses langsung internet, apa jawaban tepat tentang harga saham hari ini?", "choices": ["Mengarang angka", "Pasti harga naik", "Menyatakan telah memeriksa bursa", "Jelaskan tidak memiliki data langsung dan sarankan sumber resmi"], "correct": "D"}
+{"prompt": "Kalimat formal yang tepat untuk \"aku tidak bisa hadir besok\"?", "choices": ["Mohon maaf, saya tidak dapat hadir besok.", "Gue nggak dateng.", "Eh besok nggak ya.", "Hadir nggak lah."], "correct": "A"}
+{"prompt": "Apa fungsi sistem autentikasi?", "choices": ["Menambah harga barang", "Memastikan identitas pengguna", "Mematikan internet", "Menghapus database"], "correct": "B"}
+{"prompt": "5 × (8 + 2) = ?", "choices": ["40", "45", "50", "52"], "correct": "C"}
+{"prompt": "Manakah kesimpulan benar dari korelasi?", "choices": ["Selalu sebab akibat", "Tidak mungkin terkait", "Membuktikan semua teori", "Ada hubungan, belum tentu kausal"], "correct": "D"}

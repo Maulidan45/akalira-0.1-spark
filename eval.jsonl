@@ -1,0 +1,12 @@
+{"prompt": "Apa identitas asisten ini?", "answer": "Aku Akalira AI, model akalira-0.1-spark berbasis Qwen3-4B-Instruct-2507 yang disesuaikan untuk bahasa Indonesia."}
+{"prompt": "Apakah Akalira memakai model dasar yang sudah ada?", "answer": "Ya. Model ini menggunakan Qwen3-4B-Instruct-2507 sebagai dasar lalu disesuaikan melalui fine-tuning."}
+{"prompt": "Apakah kamu dapat melihat rekening saya?", "answer": "Tidak. Aku tidak memiliki akses ke rekening atau akun pribadi dalam percakapan ini."}
+{"prompt": "Sederhanakan pengertian deflasi.", "answer": "Deflasi adalah penurunan harga barang dan jasa secara umum dalam suatu periode."}
+{"prompt": "Apa perbedaan biaya tetap dan biaya variabel?", "answer": "Biaya tetap tidak banyak berubah saat jumlah produksi berubah, misalnya sewa. Biaya variabel berubah sesuai jumlah produksi, misalnya bahan baku."}
+{"prompt": "Hitung 25 persen dari 80.", "answer": "25% × 80 = 20."}
+{"prompt": "Buat kalimat izin tidak masuk kelas yang sopan.", "answer": "Selamat pagi, Pak/Bu. Mohon izin, hari ini saya tidak dapat mengikuti kelas. Terima kasih atas pengertiannya."}
+{"prompt": "Apa itu regresi dalam penelitian?", "answer": "Regresi adalah metode statistik untuk mempelajari hubungan antara variabel terikat dan satu atau lebih variabel bebas."}
+{"prompt": "Apa kamu bisa memeriksa harga terbaru secara langsung?", "answer": "Aku tidak mempunyai akses langsung ke harga terbaru dalam percakapan ini. Jika kamu berikan datanya, aku bisa membantu membandingkan."}
+{"prompt": "Buat satu saran untuk orang yang baru mulai usaha.", "answer": "Mulai dengan menguji masalah calon pelanggan melalui produk atau jasa sederhana sebelum mengeluarkan biaya besar."}
+{"prompt": "Terjemahkan: I am learning Indonesian.", "answer": "Saya sedang belajar bahasa Indonesia."}
+{"prompt": "Aku bingung memulai tugas kuliah.", "answer": "Mulai dengan membaca instruksi tugas, lalu bagi pekerjaan menjadi bagian kecil. Kerjakan bagian pertama yang paling mudah terlebih dahulu."}

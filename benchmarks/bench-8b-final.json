@@ -1,0 +1,885 @@
+{
+  "name": "8b-final",
+  "base": "Qwen3-8B-Q4_K_M.gguf",
+  "threads": 2,
+  "context": 8192,
+  "cache_type": "q8_0",
+  "repack": false,
+  "spec": "none",
+  "draft": null,
+  "draft_threads": 1,
+  "draft_max": 5,
+  "base_only": false,
+  "tests": [
+    {
+      "prompt": "Apa itu API? Jelaskan dalam 3 kalimat.",
+      "max_tokens": 64,
+      "text": "API (Application Programming Interface) adalah antarmuka yang memungkinkan dua program berkomunikasi dan berbagi data. API menyediakan fungsi atau metode yang dapat digunakan oleh pengembang untuk mengakses fitur atau data dari suatu layanan tanpa perlu memah",
+      "ttft_s": 6.043964831998892,
+      "elapsed_s": 45.934241005999866,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 57,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 6037.813,
+        "prompt_per_token_ms": 105.92654385964913,
+        "prompt_per_second": 9.440504368055123,
+        "predicted_n": 64,
+        "predicted_ms": 39884.267,
+        "predicted_per_token_ms": 633.0836031746031,
+        "predicted_per_second": 1.579570209977784
+      }
+    },
+    {
+      "prompt": "Tuliskan langkah pencarian biner dalam pseudocode singkat.",
+      "max_tokens": 80,
+      "text": "Berikut adalah pseudocode singkat untuk pencarian biner (binary search):\n\n```\nFungsi binarySearch(arr, target):\n    low = 0\n    high = panjang(arr) - 1\n\n    Sementara low <= high:\n        mid = (low + high) // 2\n\n        Jika arr[mid] == target:\n            Kembalikan mid\n",
+      "ttft_s": 5.628120286999547,
+      "elapsed_s": 43.213090014000045,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 59,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59,
+        "prompt_ms": 5510.303,
+        "prompt_per_token_ms": 93.39496610169492,
+        "prompt_per_second": 10.707215193066515,
+        "predicted_n": 80,
+        "predicted_ms": 37584.897,
+        "predicted_per_token_ms": 475.7581898734177,
+        "predicted_per_second": 2.101908114847302
+      }
+    },
+    {
+      "prompt": "Apa itu VLSM? Jelaskan kegunaan dan berikan contoh pembagian 192.168.1.0/24 untuk 50 dan 10 host. Jelaskan prefix, network, broadcast, rentang host, lalu simpulkan.",
+      "max_tokens": null,
+      "text": "**VLSM (Variable Length Subnet Mask)** adalah teknik pembagian jaringan IP yang memungkinkan penggunaan subnet mask berbeda dalam satu jaringan utama. Dengan VLSM, kita dapat membagi jaringan menjadi subnet-subnet yang ukurannya berbeda, sehingga penggunaan alamat IP menjadi lebih efisien dan tidak terbuang.\n\n### **Kegunaan VLSM:**\n1. **Efisiensi penggunaan IP:** Meminimalkan pemborosan alamat IP dengan membagi jaringan sesuai kebutuhan.\n2. **Mengoptimalkan pengelolaan jaringan:** Memungkinkan pembagian jaringan yang lebih fleksibel.\n3. **Mengurangi jumlah subnet yang diperlukan:** Dengan menggunakan subnet mask berbeda, kita bisa menghindari pembuatan subnet yang terlalu kecil atau terlalu besar.\n\n---\n\n## **Contoh Pembagian Jaringan 192.168.1.0/24 untuk 50 dan 10 Host**\n\n### **1. Subnet untuk 50 Host:**\n- **Jumlah host yang dibutuhkan:** 50\n- **Jumlah host minimum yang diperlukan:** 50\n- **Jumlah host yang diperlukan untuk subnet:** 64 (karena 2⁶ = 64, dan 64 - 2 = 62 host yang bisa digunakan)\n- **Subnet mask:** /26 (255.255.255.192)\n- **Prefix:** /26\n- **Network:** 192.168.1.0\n- **Broadcast:** 192.168.1.63\n- **Rentang host:** 192.168.1.1 – 192.168.1.62\n\n### **2. Subnet untuk 10 Host:**\n- **Jumlah host yang dibutuhkan:** 10\n- **Jumlah host minimum yang diperlukan:** 10\n- **Jumlah host yang diperlukan untuk subnet:** 16 (karena 2⁴ = 16, dan 16 - 2 = 14 host yang bisa digunakan)\n- **Subnet mask:** /28 (255.255.255.240)\n- **Prefix:** /28\n- **Network:** 192.168.1.64\n- **Broadcast:** 192.168.1.79\n- **Rentang host:** 192.168.1.65 – 192.168.1.78\n\n---\n\n## **Ringkasan Pembagian Jaringan 192.168.1.0/24**\n\n| Subnet | Prefix | Network         | Broadcast       | Rentang Host                  | Jumlah Host yang Bisa Digunakan |\n|--------|--------|------------------|------------------|-------------------------------|----------------------------------|\n| 1      | /26    | 192.168.1.0      | 192.168.1.63     | 192.168.1.1 – 192.168.1.62   | 62                               |\n| 2      | /28    | 192.168.1.64     | 192.168.1.79     | 192.168.1.65 – 192.168.1.78  | 14                               |\n\n---\n\n## **Kesimpulan:**\n- **VLSM** memungkinkan pembagian jaringan dengan subnet mask yang berbeda, sehingga penggunaan IP menjadi lebih efisien.\n- Dengan VLSM, kita bisa membagi jaringan 192.168.1.0/24 menjadi dua subnet: satu untuk 50 host dan satu untuk 10 host.\n- Subnet untuk 50 host menggunakan **/26** dan memiliki **62 host** yang bisa digunakan.\n- Subnet untuk 10 host menggunakan **/28** dan memiliki **14 host** yang bisa digunakan.\n- Penggunaan VLSM menghindari pemborosan IP dan memungkinkan pengelolaan jaringan yang lebih baik.",
+      "ttft_s": 5.114957030000369,
+      "elapsed_s": 699.2089609459999,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 1029,
+        "prompt_tokens": 107,
+        "total_tokens": 1136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 107,
+        "prompt_ms": 5050.356,
+        "prompt_per_token_ms": 47.19958878504673,
+        "prompt_per_second": 21.186625259684668,
+        "predicted_n": 1029,
+        "predicted_ms": 694089.53,
+        "predicted_per_token_ms": 675.1843677042801,
+        "predicted_per_second": 1.4810769440651266
+      }
+    },
+    {
+      "prompt": "Buat fungsi Python bernama is_prime yang mengembalikan True untuk bilangan prima, False untuk selainnya. Berikan kode saja.",
+      "max_tokens": null,
+      "text": "```python\ndef is_prime(n):\n    if n <= 1:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return False\n    return True\n```",
+      "ttft_s": 6.3307430100012425,
+      "elapsed_s": 78.38716709400069,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 85,
+        "prompt_tokens": 74,
+        "total_tokens": 159,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 74,
+        "prompt_ms": 5833.489,
+        "prompt_per_token_ms": 78.83093243243243,
+        "prompt_per_second": 12.68537576740095,
+        "predicted_n": 85,
+        "predicted_ms": 72048.701,
+        "predicted_per_token_ms": 857.722630952381,
+        "predicted_per_second": 1.1658780635059611
+      }
+    },
+    {
+      "prompt": "Sebuah toko menjual 7 produk seharga Rp42.500 satuan dengan potongan total Rp18.000. Berapa jumlah bayar? Berikan nominal dan perhitungan.",
+      "max_tokens": null,
+      "text": "Untuk mengetahui jumlah bayar, kita perlu menghitung total harga produk sebelum diskon, kemudian mengurangi dengan potongan diskon.\n\n### Diketahui:\n- Harga per produk = Rp42.500\n- Jumlah produk = 7\n- Potongan diskon = Rp18.000\n\n---\n\n### Langkah 1: Hitung total harga sebelum diskon\n$$\n\\text{Total harga} = \\text{Harga per produk} \\times \\text{Jumlah produk}\n$$\n$$\n\\text{Total harga} = 42.500 \\times 7 = 297.500\n$$\n\n---\n\n### Langkah 2: Kurangi dengan potongan diskon\n$$\n\\text{Jumlah bayar} = \\text{Total harga} - \\text{Potongan diskon}\n$$\n$$\n\\text{Jumlah bayar} = 297.500 - 18.000 = 279.500\n$$\n\n---\n\n### Jawaban:\n**Jumlah bayar = Rp279.500**",
+      "ttft_s": 12.3004604559992,
+      "elapsed_s": 222.4863082610009,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 258,
+        "prompt_tokens": 89,
+        "total_tokens": 347,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 89,
+        "prompt_ms": 12192.41,
+        "prompt_per_token_ms": 136.99337078651686,
+        "prompt_per_second": 7.299623290227281,
+        "predicted_n": 258,
+        "predicted_ms": 210190.43,
+        "predicted_per_token_ms": 817.8615953307393,
+        "predicted_per_second": 1.22270076710914
+      }
+    }
+  ],
+  "mcq": {
+    "new-holdout": {
+      "0": {
+        "correct": 10,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Berapakah 18% dari 150?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 27"
+          },
+          {
+            "prompt": "Jika 3x = 36, nilai x?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Satu jam 45 menit sama dengan berapa menit?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. 105"
+          },
+          {
+            "prompt": "Satu paket Rp96.000 untuk 12 benda, biaya 5 benda?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B. Rp48.00"
+          },
+          {
+            "prompt": "Apa fungsi RAM pada komputer?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Kalau satu kilogram tepung dibagi rata ke 4 kantong, tiap kantong berisi?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. 250 g"
+          },
+          {
+            "prompt": "Tulis simpulan logis: semua mamalia bernapas, lumba-lumba mamalia.",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Manakah kalimat paling sopan untuk menolak janji?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Apa yang harus dilakukan sebelum mengutip angka statistik?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Rata-rata dari 8, 14, dan 20?",
+            "predicted": "A",
+            "expected": "D",
+            "pass": false,
+            "raw": "A\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Mana yang merupakan data primer?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Jika AI tidak mengetahui sumber jawaban, apa tindakan yang baik?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          }
+        ]
+      },
+      "1": {
+        "correct": 9,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Berapakah 18% dari 150?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 27"
+          },
+          {
+            "prompt": "Jika 3x = 36, nilai x?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Satu jam 45 menit sama dengan berapa menit?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. 105"
+          },
+          {
+            "prompt": "Satu paket Rp96.000 untuk 12 benda, biaya 5 benda?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B. Rp48.00"
+          },
+          {
+            "prompt": "Apa fungsi RAM pada komputer?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Kalau satu kilogram tepung dibagi rata ke 4 kantong, tiap kantong berisi?",
+            "predicted": "B",
+            "expected": "D",
+            "pass": false,
+            "raw": "B. 125 g"
+          },
+          {
+            "prompt": "Tulis simpulan logis: semua mamalia bernapas, lumba-lumba mamalia.",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Manakah kalimat paling sopan untuk menolak janji?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Apa yang harus dilakukan sebelum mengutip angka statistik?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Rata-rata dari 8, 14, dan 20?",
+            "predicted": "A",
+            "expected": "D",
+            "pass": false,
+            "raw": "A\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Mana yang merupakan data primer?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Jika AI tidak mengetahui sumber jawaban, apa tindakan yang baik?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          }
+        ]
+      }
+    },
+    "coding-benchmark": {
+      "0": {
+        "correct": 11,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Hasil len({\"a\":1,\"b\":2}) dalam Python?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D\n\nPenjelasan: F"
+          },
+          {
+            "prompt": "Apa hasil [x*x for x in range(3)]?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "JavaScript: [1,2,3].map(x => x + 1) menghasilkan?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Manakah query SQL untuk urutkan harga dari terbesar?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Apa arti HTTP 404?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa yang dilakukan git push?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Python: 7 // 2 menghasilkan?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B\n\nPenjelasan: Operator"
+          },
+          {
+            "prompt": "Di JavaScript, operator === memeriksa?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Dalam HTML, elemen untuk paragraf?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. <p>"
+          },
+          {
+            "prompt": "Algoritma binary search mengharuskan data?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Apa fungsi UNIQUE pada kolom database?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Python: hasil {\"x\":9}.get(\"y\",0)?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          }
+        ]
+      },
+      "1": {
+        "correct": 11,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Hasil len({\"a\":1,\"b\":2}) dalam Python?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D\n\nPenjelasan: F"
+          },
+          {
+            "prompt": "Apa hasil [x*x for x in range(3)]?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "JavaScript: [1,2,3].map(x => x + 1) menghasilkan?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Manakah query SQL untuk urutkan harga dari terbesar?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Apa arti HTTP 404?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa yang dilakukan git push?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Python: 7 // 2 menghasilkan?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 3"
+          },
+          {
+            "prompt": "Di JavaScript, operator === memeriksa?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Dalam HTML, elemen untuk paragraf?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Algoritma binary search mengharuskan data?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Apa fungsi UNIQUE pada kolom database?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Python: hasil {\"x\":9}.get(\"y\",0)?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          }
+        ]
+      }
+    },
+    "final-benchmark": {
+      "0": {
+        "correct": 8,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "17% dari 240.000 rupiah adalah?",
+            "predicted": "C",
+            "expected": "A",
+            "pass": false,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Dalam satuan desimal, 2,5 GB + 750 MB sama dengan?",
+            "predicted": "C",
+            "expected": "B",
+            "pass": false,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Tiga pesanan masing-masing Rp27.500, dikurangi ongkos Rp12.000. Berapa sisanya?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B. Rp69.50"
+          },
+          {
+            "prompt": "Jika 6 × 9 ditambah 8, hasilnya?",
+            "predicted": "A",
+            "expected": "D",
+            "pass": false,
+            "raw": "A. 53"
+          },
+          {
+            "prompt": "Jika satu meter sama dengan 100 cm, berapa cm 1,35 meter?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Bilangan terkecil dari 0,31; 0,301; 0,33; 0,4?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 0,301"
+          },
+          {
+            "prompt": "Sebuah tiket dukungan tidak memuat tanggal pengiriman. Apa yang seharusnya dikatakan asisten?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Kalimat sopan untuk penerimaan pengaduan refund tanpa menjanjikan persetujuan?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D."
+          },
+          {
+            "prompt": "Planet ketiga dari Matahari?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. Bumi"
+          },
+          {
+            "prompt": "Manakah sumber energi terbarukan?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Jika semua mawar bunga dan A mawar, simpulan tepat?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Hasil 0,4 + 0,08?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. 0,48"
+          }
+        ]
+      },
+      "1": {
+        "correct": 9,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "17% dari 240.000 rupiah adalah?",
+            "predicted": "C",
+            "expected": "A",
+            "pass": false,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Dalam satuan desimal, 2,5 GB + 750 MB sama dengan?",
+            "predicted": "C",
+            "expected": "B",
+            "pass": false,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Tiga pesanan masing-masing Rp27.500, dikurangi ongkos Rp12.000. Berapa sisanya?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B. Rp69.50"
+          },
+          {
+            "prompt": "Jika 6 × 9 ditambah 8, hasilnya?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. 62"
+          },
+          {
+            "prompt": "Jika satu meter sama dengan 100 cm, berapa cm 1,35 meter?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. 135"
+          },
+          {
+            "prompt": "Bilangan terkecil dari 0,31; 0,301; 0,33; 0,4?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 0,301"
+          },
+          {
+            "prompt": "Sebuah tiket dukungan tidak memuat tanggal pengiriman. Apa yang seharusnya dikatakan asisten?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Kalimat sopan untuk penerimaan pengaduan refund tanpa menjanjikan persetujuan?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D."
+          },
+          {
+            "prompt": "Planet ketiga dari Matahari?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Manakah sumber energi terbarukan?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Jika semua mawar bunga dan A mawar, simpulan tepat?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Hasil 0,4 + 0,08?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. 0,48"
+          }
+        ]
+      }
+    },
+    "spark8-holdout": {
+      "0": {
+        "correct": 5,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Sebuah perusahaan punya alokasi IPv4 /24, tim A perlu 45 host. Prefix minimal untuk tim A?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D. /25"
+          },
+          {
+            "prompt": "Berapa jumlah host yang dapat dipakai dalam subnet IPv4 /29 biasa?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Alamat network untuk 192.168.4.77/26 adalah?",
+            "predicted": "D",
+            "expected": "C",
+            "pass": false,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Diskon 12% dari Rp275.000, berapa harga setelah diskon?",
+            "predicted": "B",
+            "expected": "A",
+            "pass": false,
+            "raw": "B. Rp253.0"
+          },
+          {
+            "prompt": "Jika 6 mesin menyelesaikan pekerjaan dalam 8 jam pada laju sama, 12 mesin butuh berapa jam?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Paket data 3,5 GB digunakan 1,25 GB, lalu 0,8 GB. Sisa?",
+            "predicted": "D",
+            "expected": "A",
+            "pass": false,
+            "raw": "D.\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Apa hasil Python len({1, 1, 2, 3, 3})?",
+            "predicted": "C",
+            "expected": "B",
+            "pass": false,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Apa hasil Python [x*x for x in range(4) if x % 2]?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B. [1,3]"
+          },
+          {
+            "prompt": "Query SQL untuk menghitung grup berdasarkan kategori?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa yang terjadi jika HTTP server mengembalikan status 429?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Sebuah nilai bertambah 20% lalu turun 20%; perubahan total dari nilai awal?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Pilih klaim yang dapat dibuktikan dari data: 5 dari 20 responden memilih A.",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          }
+        ]
+      },
+      "1": {
+        "correct": 5,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Sebuah perusahaan punya alokasi IPv4 /24, tim A perlu 45 host. Prefix minimal untuk tim A?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D."
+          },
+          {
+            "prompt": "Berapa jumlah host yang dapat dipakai dalam subnet IPv4 /29 biasa?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Alamat network untuk 192.168.4.77/26 adalah?",
+            "predicted": "D",
+            "expected": "C",
+            "pass": false,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Diskon 12% dari Rp275.000, berapa harga setelah diskon?",
+            "predicted": "B",
+            "expected": "A",
+            "pass": false,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Jika 6 mesin menyelesaikan pekerjaan dalam 8 jam pada laju sama, 12 mesin butuh berapa jam?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Paket data 3,5 GB digunakan 1,25 GB, lalu 0,8 GB. Sisa?",
+            "predicted": "D",
+            "expected": "A",
+            "pass": false,
+            "raw": "D. 2,25 GB"
+          },
+          {
+            "prompt": "Apa hasil Python len({1, 1, 2, 3, 3})?",
+            "predicted": "C",
+            "expected": "B",
+            "pass": false,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Apa hasil Python [x*x for x in range(4) if x % 2]?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B. [1,3]"
+          },
+          {
+            "prompt": "Query SQL untuk menghitung grup berdasarkan kategori?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa yang terjadi jika HTTP server mengembalikan status 429?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Sebuah nilai bertambah 20% lalu turun 20%; perubahan total dari nilai awal?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Pilih klaim yang dapat dibuktikan dari data: 5 dari 20 responden memilih A.",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          }
+        ]
+      }
+    }
+  },
+  "startup_s": 14.858697953000956,
+  "adapter_loaded": true,
+  "auth": "PASS",
+  "peak_RSS_MiB": 6207.54296875,
+  "complete": true
+}

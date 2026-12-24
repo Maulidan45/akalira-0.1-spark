@@ -1,0 +1,281 @@
+{
+  "functional_tests": {
+    "vlsm": {
+      "checks": {
+        "/26": true,
+        "255.255.255.192": true,
+        "192.168.1.0": true,
+        "192.168.1.63": true,
+        "192.168.1.1 – 192.168.1.62": true,
+        "/28": true,
+        "255.255.255.240": true,
+        "192.168.1.64": true,
+        "192.168.1.79": true,
+        "192.168.1.65 – 192.168.1.78": true
+      },
+      "completion_tokens": 1029,
+      "finish_reason": "stop",
+      "seconds": 699.2089609459999,
+      "passed": true
+    },
+    "coding": {
+      "prompt": "Buat fungsi Python bernama is_prime yang mengembalikan True untuk bilangan prima, False untuk selainnya. Berikan kode saja.",
+      "code": "def is_prime(n):\n    if n <= 1:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    for i in range(3, int(n**0.5) + 1, 2):\n        if n % i == 0:\n            return False\n    return True\n",
+      "cases": [
+        {
+          "n": -10,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": -1,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 0,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 1,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 2,
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "n": 3,
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "n": 4,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 17,
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "n": 25,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 49,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 97,
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "n": 121,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        },
+        {
+          "n": 997,
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "n": 1001,
+          "expected": false,
+          "actual": false,
+          "pass": true
+        }
+      ],
+      "passed": 14,
+      "total": 14
+    },
+    "arithmetic": {
+      "output": "Untuk mengetahui jumlah bayar, kita perlu menghitung total harga produk sebelum diskon, kemudian mengurangi dengan potongan diskon.\n\n### Diketahui:\n- Harga per produk = Rp42.500\n- Jumlah produk = 7\n- Potongan diskon = Rp18.000\n\n---\n\n### Langkah 1: Hitung total harga sebelum diskon\n$$\n\\text{Total harga} = \\text{Harga per produk} \\times \\text{Jumlah produk}\n$$\n$$\n\\text{Total harga} = 42.500 \\times 7 = 297.500\n$$\n\n---\n\n### Langkah 2: Kurangi dengan potongan diskon\n$$\n\\text{Jumlah bayar} = \\text{Total harga} - \\text{Potongan diskon}\n$$\n$$\n\\text{Jumlah bayar} = 297.500 - 18.000 = 279.500\n$$\n\n---\n\n### Jawaban:\n**Jumlah bayar = Rp279.500**",
+      "expected_rupiah": 279500,
+      "contains_expected": true,
+      "finish_reason": "stop",
+      "completion_tokens": 258,
+      "elapsed_s": 222.4863082610009,
+      "passed": true
+    }
+  },
+  "model_id": "akalira-0.1-spark",
+  "variant": "8B",
+  "parameters": 8191767552,
+  "trainable_parameters": 1032192,
+  "training_base": "unsloth/Qwen3-8B-bnb-4bit",
+  "training_revision": "1deaf68f694c40dbce295da300851729d759b21a",
+  "upstream_base": "Qwen/Qwen3-8B",
+  "upstream_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "training_updates": 64,
+  "training_examples_available": 172,
+  "training_steps_seconds": 2420.292920221,
+  "training_peak_RSS_MiB": 5759.1875,
+  "training_quantization": "NF4",
+  "adapter_scale": 1.0,
+  "adapter_safetensors_sha256": "5f07ee267ce1e9a7004ef965434abe45da284acc19df71ca03a7d5e6c20bb62a",
+  "adapter_gguf_sha256": "40428dcd89a03111edc3bff94473b9251aafeb1cea541079ecd781128381c6ad",
+  "runtime_bases": {
+    "Q3_K_M": {
+      "repo": "unsloth/Qwen3-8B-GGUF",
+      "revision": "a6adef130ffb23ddaf1a62fec9dced968c9bc482",
+      "filename": "Qwen3-8B-Q3_K_M.gguf",
+      "bytes": 4124161856,
+      "sha256": "4924cf38a3b3c4b27ead5ccb93e27027f9418738506ac50a24a70dfe8581a007",
+      "url": "https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/a6adef130ffb23ddaf1a62fec9dced968c9bc482/Qwen3-8B-Q3_K_M.gguf"
+    },
+    "Q4_K_M": {
+      "repo": "unsloth/Qwen3-8B-GGUF",
+      "revision": "a6adef130ffb23ddaf1a62fec9dced968c9bc482",
+      "filename": "Qwen3-8B-Q4_K_M.gguf",
+      "bytes": 5027784512,
+      "sha256": "120307ba529eb2439d6c430d94104dabd578497bc7bfe7e322b5d9933b449bd4",
+      "url": "https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/a6adef130ffb23ddaf1a62fec9dced968c9bc482/Qwen3-8B-Q4_K_M.gguf"
+    }
+  },
+  "draft_base": {
+    "repo": "Qwen/Qwen3-0.6B-GGUF",
+    "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+    "filename": "Qwen3-0.6B-Q8_0.gguf",
+    "bytes": 639446688,
+    "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf"
+  },
+  "recommended_runtime": {
+    "quantization": "Q4_K_M",
+    "scale": 1.0,
+    "validation_score": 22,
+    "q4_validation_base": 22,
+    "q4_validation_full": 22,
+    "q3_validation_full": 22,
+    "threads": 2,
+    "context": 8192,
+    "cache_type": "q8_0",
+    "spec": "none"
+  },
+  "speed_trials": {
+    "8b-Q4_K_M-t2": {
+      "range_tps": [
+        1.41,
+        1.59
+      ],
+      "peak_RSS_GiB": 5.08,
+      "context": 4096,
+      "threads": 2,
+      "samples": 2
+    },
+    "8b-Q3_K_M-t2": {
+      "range_tps": [
+        1.31,
+        1.66
+      ],
+      "peak_RSS_GiB": 4.24,
+      "context": 4096,
+      "threads": 2,
+      "samples": 2
+    },
+    "8b-Q4-context8k": {
+      "range_tps": [
+        1.48,
+        2.16
+      ],
+      "peak_RSS_GiB": 5.38,
+      "context": 8192,
+      "threads": 2,
+      "samples": 2
+    },
+    "8b-Q4-draft": {
+      "range_tps": [
+        1.11,
+        1.44
+      ],
+      "peak_RSS_GiB": 5.97,
+      "context": 4096,
+      "threads": 2,
+      "samples": 2
+    },
+    "8b-Q4-ngram": {
+      "range_tps": [
+        1.39,
+        1.56
+      ],
+      "peak_RSS_GiB": 5.08,
+      "context": 4096,
+      "threads": 2,
+      "samples": 2
+    },
+    "4b-baseline": {
+      "range_tps": [
+        2.81,
+        3.21
+      ],
+      "peak_RSS_GiB": 2.72,
+      "context": 4096,
+      "threads": 2,
+      "samples": 2
+    }
+  },
+  "selected_runtime_peak_RSS_GiB": 6.06,
+  "gguf_holdout": {
+    "new-holdout": {
+      "base": 10,
+      "adapter": 9,
+      "total": 12
+    },
+    "coding-benchmark": {
+      "base": 11,
+      "adapter": 11,
+      "total": 12
+    },
+    "final-benchmark": {
+      "base": 8,
+      "adapter": 9,
+      "total": 12
+    },
+    "spark8-holdout": {
+      "base": 5,
+      "adapter": 5,
+      "total": 12
+    }
+  },
+  "spark4b_fresh_holdout": 8,
+  "context_native": 32768,
+  "context_extended_upstream_yarn": 131072,
+  "context_GPU_Spark_verified": false,
+  "max_output_tokens": null,
+  "llama_cpp": {
+    "tag": "b13683",
+    "asset": "https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-ubuntu-x64.tar.gz",
+    "size": 24819461,
+    "digest": "sha256:1281913e3e54566a8bb2f2bea9303f9554cabe8139c88d84626abd00757f29c3",
+    "source": "https://api.github.com/repos/ggml-org/llama.cpp/tarball/b13683"
+  },
+  "limitations": [
+    "Not a standalone full merged checkpoint; requires the exact base weights.",
+    "64 synthetic SFT updates; not a broad capability benchmark.",
+    "NF4 evaluation was intentionally stopped after training; no NF4 evaluation scores reported.",
+    "4K and 8K context allocation tested with short prompts; GPU profiles configured, not tested.",
+    "Draft speculation did not accelerate these CPU samples; disabled by default."
+  ]
+}

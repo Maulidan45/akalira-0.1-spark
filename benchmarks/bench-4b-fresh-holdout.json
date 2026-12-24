@@ -1,0 +1,113 @@
+{
+  "name": "4b-fresh-holdout",
+  "base": "base.gguf",
+  "threads": 2,
+  "context": 4096,
+  "cache_type": "q8_0",
+  "repack": false,
+  "spec": "none",
+  "draft": null,
+  "draft_threads": 1,
+  "draft_max": 5,
+  "base_only": false,
+  "tests": [],
+  "mcq": {
+    "spark8-holdout": {
+      "1.0": {
+        "correct": 8,
+        "total": 12,
+        "answers": [
+          {
+            "prompt": "Sebuah perusahaan punya alokasi IPv4 /24, tim A perlu 45 host. Prefix minimal untuk tim A?",
+            "predicted": "D",
+            "expected": "B",
+            "pass": false,
+            "raw": "D"
+          },
+          {
+            "prompt": "Berapa jumlah host yang dapat dipakai dalam subnet IPv4 /29 biasa?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Alamat network untuk 192.168.4.77/26 adalah?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Diskon 12% dari Rp275.000, berapa harga setelah diskon?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Jika 6 mesin menyelesaikan pekerjaan dalam 8 jam pada laju sama, 12 mesin butuh berapa jam?",
+            "predicted": null,
+            "expected": "D",
+            "pass": false,
+            "raw": "Diketahui:\n\n- "
+          },
+          {
+            "prompt": "Paket data 3,5 GB digunakan 1,25 GB, lalu 0,8 GB. Sisa?",
+            "predicted": null,
+            "expected": "A",
+            "pass": false,
+            "raw": "Paket data awal: 3"
+          },
+          {
+            "prompt": "Apa hasil Python len({1, 1, 2, 3, 3})?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "Apa hasil Python [x*x for x in range(4) if x % 2]?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B"
+          },
+          {
+            "prompt": "Query SQL untuk menghitung grup berdasarkan kategori?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa yang terjadi jika HTTP server mengembalikan status 429?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Sebuah nilai bertambah 20% lalu turun 20%; perubahan total dari nilai awal?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Pilih klaim yang dapat dibuktikan dari data: 5 dari 20 responden memilih A.",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          }
+        ]
+      }
+    }
+  },
+  "startup_s": 5.617302008999104,
+  "adapter_loaded": true,
+  "auth": "PASS",
+  "peak_RSS_MiB": 2870.28515625,
+  "complete": true
+}

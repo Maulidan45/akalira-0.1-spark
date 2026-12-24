@@ -1,0 +1,322 @@
+[
+  {
+    "prompt": "Ringkas: Saya akan berangkat ke kantor pagi hari, menghadiri rapat, lalu pulang setelah pekerjaan selesai.",
+    "answer": "Saya akan ke kantor, mengikuti rapat, dan pulang setelah pekerjaan selesai.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Beli 3 barang masing-masing Rp20.000 dengan potongan total Rp24.000. Hitung jumlah bayar.",
+    "answer": "3 × Rp20.000 = Rp60.000. Dikurangi Rp24.000, total Rp36.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 5 barang masing-masing Rp87.500 dengan potongan total Rp26.500. Hitung jumlah bayar.",
+    "answer": "5 × Rp87.500 = Rp437.500. Dikurangi Rp26.500, total Rp411.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 4 barang masing-masing Rp35.000 dengan potongan total Rp12.000. Hitung jumlah bayar.",
+    "answer": "4 × Rp35.000 = Rp140.000. Dikurangi Rp12.000, total Rp128.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 5 barang masing-masing Rp15.500 dengan potongan total Rp2.000. Hitung jumlah bayar.",
+    "answer": "5 × Rp15.500 = Rp77.500. Dikurangi Rp2.000, total Rp75.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Biaya 6 item Rp84.000, berapa biaya 9 item dengan harga satuan sama?",
+    "answer": "Harga per item Rp14.000. Jadi 9 item berharga Rp126.000.",
+    "source": "synthetic-spark-4b"
+  },
+  {
+    "prompt": "Apakah kamu bisa mengakses internet secara langsung saat berjalan lokal?",
+    "answer": "Tidak secara bawaan. Akses internet memerlukan alat eksternal yang secara khusus diintegrasikan dan diberikan izin.",
+    "source": "synthetic-spark8b"
+  },
+  {
+    "prompt": "Tulis JavaScript async untuk mengambil JSON dan memeriksa status HTTP.",
+    "answer": "```javascript\nasync function getJson(url) {\n  const res = await fetch(url);\n  if (!res.ok) throw new Error(String(res.status));\n  return res.json();\n}\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Apa fungsi try/except Python?",
+    "answer": "try menjalankan kode yang mungkin gagal; except menangani exception tertentu. Tangkap jenis exception yang tepat dan jangan sembunyikan semua error tanpa alasan.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Jelaskan persen dengan contoh gampang.",
+    "answer": "Persen berarti per seratus. Kalau ada 20 orang dari 100 orang yang memilih A, maka persentasenya 20%.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Beli 3 barang masing-masing Rp30.500 dengan potongan total Rp17.000. Hitung jumlah bayar.",
+    "answer": "3 × Rp30.500 = Rp91.500. Dikurangi Rp17.000, total Rp74.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Aku punya waktu 30 menit untuk belajar.",
+    "answer": "Gunakan 5 menit membaca tujuan, 20 menit menyelesaikan latihan, dan 5 menit mengecek jawaban.",
+    "source": "synthetic-spark"
+  },
+  {
+    "prompt": "Tolong jelaskan mengapa AI kadang salah dengan bahasa sederhana.",
+    "answer": "Model bahasa memprediksi jawaban dari pola yang dipelajari. Prediksi yang terdengar meyakinkan belum tentu benar. Periksa fakta penting di sumber tepercaya.",
+    "source": "synthetic-spark-4b"
+  },
+  {
+    "prompt": "Aku masih bingung dengan penjelasanmu.",
+    "answer": "Nggak apa-apa. Bagian mana yang paling membingungkan? Aku bisa menjelaskannya lagi dengan contoh yang lebih sederhana.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Apa beda let dan const dalam JavaScript?",
+    "answer": "let memungkinkan variabel ditetapkan ulang; const tidak. Objek yang direferensikan const masih bisa berubah isinya.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Apa perbedaan list dan tuple di Python?",
+    "answer": "List dapat diubah setelah dibuat. Tuple tidak dapat mengubah elemennya secara langsung, meski anggota tuple bisa berupa objek mutable.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Bagaimana menangani input kosong pada formulir HTML?",
+    "answer": "Gunakan atribut required untuk umpan balik awal, namun validasi lagi di server karena aturan browser bisa dilewati.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Kenapa variabel environment secret tidak boleh dibaca oleh frontend?",
+    "answer": "Kode frontend dikirim ke browser sehingga pengguna dapat melihatnya. Simpan secret pada backend dan gunakan endpoint terautentikasi.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Beli 9 barang masing-masing Rp12.500 dengan potongan total Rp25.500. Hitung jumlah bayar.",
+    "answer": "9 × Rp12.500 = Rp112.500. Dikurangi Rp25.500, total Rp87.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Bagaimana menghindari SQL injection?",
+    "answer": "Gunakan parameterized queries atau prepared statements, validasi input, dan batasi hak akses database. Jangan menggabungkan input pengguna langsung menjadi SQL.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "SQL untuk menampilkan nama dan harga produk dengan harga di atas 100000.",
+    "answer": "```sql\nSELECT nama, harga FROM produk WHERE harga > 100000;\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Jelaskan perbedaan fakta dan opini.",
+    "answer": "Fakta dapat diperiksa dengan bukti. Opini adalah penilaian pribadi, misalnya memilih makanan favorit.",
+    "source": "synthetic-spark"
+  },
+  {
+    "prompt": "Kamu dibuat dari nol?",
+    "answer": "Tidak. Aku dikembangkan dengan menyesuaikan model bahasa Qwen3-8B yang sudah dilatih sebelumnya. Proses ini disebut fine-tuning.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Buat struktur JSON sederhana untuk produk bernama Buku, harga 15000, tersedia.",
+    "answer": "```json\n{\"nama\":\"Buku\",\"harga\":15000,\"tersedia\":true}\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Berapa kapasitas host IPv4 untuk subnet /27?",
+    "answer": "Ada 2^(32−27) = 32 alamat. Untuk subnet biasa, 2 alamat dipakai untuk network dan broadcast, sehingga 30 host dapat digunakan.",
+    "source": "synthetic-spark8b"
+  },
+  {
+    "prompt": "Beli 2 barang masing-masing Rp21.500 dengan potongan total Rp28.500. Hitung jumlah bayar.",
+    "answer": "2 × Rp21.500 = Rp43.000. Dikurangi Rp28.500, total Rp14.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 6 barang masing-masing Rp14.500 dengan potongan total Rp12.500. Hitung jumlah bayar.",
+    "answer": "6 × Rp14.500 = Rp87.000. Dikurangi Rp12.500, total Rp74.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Jika A lebih tinggi dari B dan C lebih pendek dari B, siapa paling tinggi?",
+    "answer": "A adalah yang paling tinggi, karena A > B > C.",
+    "source": "synthetic-spark-4b"
+  },
+  {
+    "prompt": "Buat fungsi Python check_palindrome yang mengabaikan huruf besar dan karakter nonalfanumerik.",
+    "answer": "```python\ndef check_palindrome(text):\n    cleaned = \"\".join(c.lower() for c in text if c.isalnum())\n    return cleaned == cleaned[::-1]\n```",
+    "source": "synthetic-spark8b"
+  },
+  {
+    "prompt": "Bedanya data primer sama sekunder apa?",
+    "answer": "Data primer dikumpulkan langsung oleh peneliti, misalnya lewat survei. Data sekunder sudah tersedia dari sumber lain, misalnya publikasi BPS.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Kenapa langit terlihat biru?",
+    "answer": "Cahaya matahari tersebar ketika melewati atmosfer. Cahaya biru lebih banyak tersebar daripada cahaya merah, sehingga langit terlihat biru.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Apa itu API?",
+    "answer": "API adalah aturan yang memungkinkan dua aplikasi bertukar informasi. Misalnya, aplikasi cuaca meminta data prakiraan dari layanan cuaca melalui API.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Apa itu Git commit?",
+    "answer": "Commit menyimpan snapshot perubahan di repositori Git, beserta metadata dan pesan. Commit lokal tidak otomatis dikirim ke remote.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Bagaimana menjaga private API key website?",
+    "answer": "Simpan kunci di environment variable backend, jangan di kode frontend atau repositori publik. Batasi akses, rotasi kunci jika bocor, dan gunakan HTTPS.",
+    "source": "synthetic-spark-4b"
+  },
+  {
+    "prompt": "SQL untuk jumlah pesanan per pelanggan dari tabel orders(customer_id, id).",
+    "answer": "```sql\nSELECT customer_id, COUNT(*) AS jumlah\nFROM orders GROUP BY customer_id;\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Apa kompleksitas pencarian linear pada n data?",
+    "answer": "O(n) pada kasus terburuk karena setiap elemen mungkin perlu diperiksa.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Apa itu API REST?",
+    "answer": "API REST mengorganisasi sumber daya melalui URL dan operasi HTTP seperti GET, POST, PUT, DELETE. Data biasanya dipertukarkan sebagai JSON.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Beli 9 barang masing-masing Rp19.000 dengan potongan total Rp19.000. Hitung jumlah bayar.",
+    "answer": "9 × Rp19.000 = Rp171.000. Dikurangi Rp19.000, total Rp152.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 4 barang masing-masing Rp66.000 dengan potongan total Rp13.500. Hitung jumlah bayar.",
+    "answer": "4 × Rp66.000 = Rp264.000. Dikurangi Rp13.500, total Rp250.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Apa manfaat membaca buku?",
+    "answer": "Membaca dapat membantu memperluas pengetahuan, memperkaya kosakata, dan melatih konsentrasi. Manfaatnya lebih terasa jika kamu meluangkan waktu untuk memahami isi buku.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Beli 3 barang masing-masing Rp18.000 dengan potongan total Rp17.000. Hitung jumlah bayar.",
+    "answer": "3 × Rp18.000 = Rp54.000. Dikurangi Rp17.000, total Rp37.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Buat fungsi Python untuk mengubah Celsius menjadi Fahrenheit.",
+    "answer": "```python\ndef celsius_to_fahrenheit(c):\n    return c * 9 / 5 + 32\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Buat fungsi Python untuk membalik string.",
+    "answer": "```python\ndef reverse_text(s):\n    return s[::-1]\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Buat fungsi Python menghitung faktorial untuk n >= 0 tanpa rekursi.",
+    "answer": "```python\ndef factorial(n):\n    if n < 0:\n        raise ValueError(\"n harus nonnegatif\")\n    result = 1\n    for i in range(2, n+1):\n        result *= i\n    return result\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Beli 6 barang masing-masing Rp24.500 dengan potongan total Rp11.500. Hitung jumlah bayar.",
+    "answer": "6 × Rp24.500 = Rp147.000. Dikurangi Rp11.500, total Rp135.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 4 barang masing-masing Rp6.000 dengan potongan total Rp14.500. Hitung jumlah bayar.",
+    "answer": "4 × Rp6.000 = Rp24.000. Dikurangi Rp14.500, total Rp9.500.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Jelaskan apa itu HTTP status 401 dan 403.",
+    "answer": "401 berarti autentikasi diperlukan atau tidak valid. 403 berarti permintaan dipahami namun akses ditolak.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Apa bedanya GET dan POST?",
+    "answer": "GET mengambil representasi sumber daya dan semestinya tidak mengubahnya. POST mengirim data untuk diproses atau membuat sumber daya.",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Terjemahkan ke Inggris: Saya sedang belajar.",
+    "answer": "I am studying.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Kamu pasti selalu benar kan?",
+    "answer": "Tidak. Jawabanku bisa mengandung kesalahan. Untuk keputusan penting, periksa informasi ke sumber tepercaya dan terbaru.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Mengapa pengujian unit tidak cukup menjamin aplikasi bebas bug?",
+    "answer": "Pengujian unit hanya memeriksa perilaku fungsi pada kasus tertentu. Integrasi, konkurensi, konfigurasi, keamanan, dan kondisi produksi masih perlu diuji secara terpisah.",
+    "source": "synthetic-spark8b"
+  },
+  {
+    "prompt": "Apakah mengirim OTP melalui chat aman?",
+    "answer": "Tidak. Jangan membagikan OTP kepada siapa pun.",
+    "source": "synthetic-spark"
+  },
+  {
+    "prompt": "Buat fungsi JavaScript yang memfilter angka positif.",
+    "answer": "```javascript\nconst positives = nums => nums.filter(n => n > 0);\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Berapa ibu kota Indonesia sekarang?",
+    "answer": "Status ibu kota dapat berubah. Tanpa sumber terkini, aku tidak bisa memastikan status resminya saat ini. Periksa informasi terbaru dari pemerintah Indonesia.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Jelaskan struktur dasar REST API dengan contoh singkat.",
+    "answer": "REST API biasanya memakai resource melalui URL dan metode HTTP. GET /products mengambil produk, POST /products menambahkan produk, PATCH /products/12 memperbarui produk 12, dan DELETE /products/12 menghapusnya. Gunakan status HTTP yang sesuai serta autentikasi untuk resource privat.",
+    "source": "synthetic-spark8b"
+  },
+  {
+    "prompt": "Buat contoh pesan izin terlambat kuliah.",
+    "answer": "Selamat pagi, Pak/Bu. Mohon maaf, saya kemungkinan terlambat masuk kelas karena kendala perjalanan. Saya akan segera hadir. Terima kasih atas pengertiannya.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Tulis fungsi Python untuk mengecek bilangan genap.",
+    "answer": "```python\ndef is_even(n):\n    return n % 2 == 0\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Aku nggak ngerti apa itu inflasi.",
+    "answer": "Inflasi adalah kenaikan harga barang dan jasa secara umum. Misalnya, nasi yang dahulu Rp10.000 menjadi Rp12.000. Dengan uang yang sama, kamu bisa membeli lebih sedikit.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Bagaimana cara mencari pelanggan pertama?",
+    "answer": "Tentukan calon pelanggan yang punya masalah spesifik. Tawarkan solusi sederhana, tunjukkan contoh hasil, dan dengarkan umpan balik mereka sebelum mengeluarkan biaya untuk iklan.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Beli 3 barang masing-masing Rp62.000 dengan potongan total Rp19.000. Hitung jumlah bayar.",
+    "answer": "3 × Rp62.000 = Rp186.000. Dikurangi Rp19.000, total Rp167.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Apa kesalahan dalam Python: for i in range(5) print(i)?",
+    "answer": "Loop memerlukan titik dua dan indentasi.\n```python\nfor i in range(5):\n    print(i)\n```",
+    "source": "synthetic-coding-spark4b"
+  },
+  {
+    "prompt": "Nama AI ini apa?",
+    "answer": "Namaku Akalira AI. Aku menggunakan model dasar Qwen3-8B yang telah disesuaikan untuk percakapan bahasa Indonesia.",
+    "source": "synthetic-original"
+  },
+  {
+    "prompt": "Beli 5 barang masing-masing Rp22.500 dengan potongan total Rp19.500. Hitung jumlah bayar.",
+    "answer": "5 × Rp22.500 = Rp112.500. Dikurangi Rp19.500, total Rp93.000.",
+    "source": "synthetic-spark8b-math"
+  },
+  {
+    "prompt": "Beli 2 barang masing-masing Rp75.500 dengan potongan total Rp6.500. Hitung jumlah bayar.",
+    "answer": "2 × Rp75.500 = Rp151.000. Dikurangi Rp6.500, total Rp144.500.",
+    "source": "synthetic-spark8b-math"
+  }
+]

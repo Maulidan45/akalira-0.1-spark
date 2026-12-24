@@ -1,0 +1,72 @@
+{
+  "name": "8b-Q4_K_M-t4",
+  "base": "Qwen3-8B-Q4_K_M.gguf",
+  "threads": 4,
+  "context": 4096,
+  "cache_type": "q8_0",
+  "repack": false,
+  "spec": "none",
+  "base_only": false,
+  "tests": [
+    {
+      "prompt": "Apa itu API? Jelaskan dalam 3 kalimat.",
+      "max_tokens": 64,
+      "text": "API (Application Programming Interface) adalah antarmuka yang memungkinkan dua program berkomunikasi dan berbagi data. API menyediakan fungsi atau metode yang dapat digunakan oleh pengembang untuk mengakses fitur atau data dari suatu layanan tanpa perlu memah",
+      "ttft_s": 6.201924000000872,
+      "elapsed_s": 76.5002480940002,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 57,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 6188.735,
+        "prompt_per_token_ms": 108.57429824561403,
+        "prompt_per_second": 9.210282876872252,
+        "predicted_n": 64,
+        "predicted_ms": 70298.77,
+        "predicted_per_token_ms": 1115.8534920634922,
+        "predicted_per_second": 0.8961749970874312
+      }
+    },
+    {
+      "prompt": "Tuliskan langkah pencarian biner dalam pseudocode singkat.",
+      "max_tokens": 80,
+      "text": "Berikut adalah pseudocode singkat untuk pencarian biner (binary search):\n\n```\nFungsi binarySearch(arr, target):\n    low = 0\n    high = panjang(arr) - 1\n\n    Sementara low <= high:\n        mid = (low + high) // 2\n\n        Jika arr[mid] == target:\n            Kembalikan mid\n",
+      "ttft_s": 5.462362528000085,
+      "elapsed_s": 107.09179503199994,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 59,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59,
+        "prompt_ms": 5296.97,
+        "prompt_per_token_ms": 89.77915254237288,
+        "prompt_per_second": 11.138443298716059,
+        "predicted_n": 80,
+        "predicted_ms": 101627.746,
+        "predicted_per_token_ms": 1286.427164556962,
+        "predicted_per_second": 0.7773467690604887
+      }
+    }
+  ],
+  "mcq": {},
+  "startup_s": 9.067086709999785,
+  "adapter_loaded": true,
+  "auth": "PASS",
+  "peak_RSS_MiB": 5201.63671875,
+  "complete": true
+}

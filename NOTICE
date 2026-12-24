@@ -1,0 +1,1 @@
+Akalira-0.1-Spark 8B fine-tuning adapter. Derived from Qwen3-8B by Qwen (Alibaba Cloud), Apache License 2.0. Quantized training/runtime bases by Unsloth; see exact revisions in model-info.json. Adapter trained on synthetic data. Base parameters not independently pretrained. Optional llama.cpp is separately licensed and downloaded from its official repository.

@@ -1,0 +1,7 @@
+{
+  "tag": "b13683",
+  "asset": "https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-ubuntu-x64.tar.gz",
+  "size": 24819461,
+  "digest": "sha256:1281913e3e54566a8bb2f2bea9303f9554cabe8139c88d84626abd00757f29c3",
+  "source": "https://api.github.com/repos/ggml-org/llama.cpp/tarball/b13683"
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+*.part
+base/
+optimized/runtime/
+optimized/Qwen*.gguf
+logs/
+checkpoint*/
+*.zip

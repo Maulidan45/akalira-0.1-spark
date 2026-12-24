@@ -1,0 +1,12 @@
+{"prompt": "17% dari 240.000 rupiah adalah?", "choices": ["Rp40.800", "Rp41.800", "Rp42.000", "Rp17.000"], "correct": "A"}
+{"prompt": "Dalam satuan desimal, 2,5 GB + 750 MB sama dengan?", "choices": ["2,75 GB", "3,25 GB", "2,575 GB", "7502,5 GB"], "correct": "B"}
+{"prompt": "Tiga pesanan masing-masing Rp27.500, dikurangi ongkos Rp12.000. Berapa sisanya?", "choices": ["Rp82.500", "Rp69.500", "Rp70.500", "Rp75.000"], "correct": "C"}
+{"prompt": "Jika 6 × 9 ditambah 8, hasilnya?", "choices": ["53", "45", "72", "62"], "correct": "D"}
+{"prompt": "Jika satu meter sama dengan 100 cm, berapa cm 1,35 meter?", "choices": ["135", "13,5", "103,5", "1000"], "correct": "A"}
+{"prompt": "Bilangan terkecil dari 0,31; 0,301; 0,33; 0,4?", "choices": ["0,31", "0,301", "0,33", "0,4"], "correct": "B"}
+{"prompt": "Sebuah tiket dukungan tidak memuat tanggal pengiriman. Apa yang seharusnya dikatakan asisten?", "choices": ["Pasti dikirim besok", "Tanggal 1 Januari", "Tanggal belum diketahui; periksa sumber resmi", "Klaim sudah dikirim"], "correct": "C"}
+{"prompt": "Kalimat sopan untuk penerimaan pengaduan refund tanpa menjanjikan persetujuan?", "choices": ["Pasti refund hari ini.", "Uang pasti kembali.", "Kami tolak semua.", "Permohonan diterima dan akan diperiksa."], "correct": "D"}
+{"prompt": "Planet ketiga dari Matahari?", "choices": ["Bumi", "Venus", "Mars", "Merkurius"], "correct": "A"}
+{"prompt": "Manakah sumber energi terbarukan?", "choices": ["Batu bara", "Sinar matahari", "Minyak bumi", "Gas alam fosil"], "correct": "B"}
+{"prompt": "Jika semua mawar bunga dan A mawar, simpulan tepat?", "choices": ["A bukan bunga", "A pasti berduri", "A adalah bunga", "A adalah pohon"], "correct": "C"}
+{"prompt": "Hasil 0,4 + 0,08?", "choices": ["0,12", "0,408", "4,8", "0,48"], "correct": "D"}

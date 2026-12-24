@@ -1,0 +1,371 @@
+{
+  "name": "8b-Q4-validation",
+  "base": "Qwen3-8B-Q4_K_M.gguf",
+  "threads": 2,
+  "context": 4096,
+  "cache_type": "q8_0",
+  "repack": false,
+  "spec": "none",
+  "draft": null,
+  "draft_threads": 1,
+  "draft_max": 5,
+  "base_only": false,
+  "tests": [],
+  "mcq": {
+    "benchmark": {
+      "0.0": {
+        "correct": 22,
+        "total": 24,
+        "answers": [
+          {
+            "prompt": "25% dari 80 berapa?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 20"
+          },
+          {
+            "prompt": "Harga Rp160.000 diskon 25%. Harga akhirnya?",
+            "predicted": "D",
+            "expected": "C",
+            "pass": false,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "9 × 7 + 2 = ?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. 65"
+          },
+          {
+            "prompt": "40% dari 90 = ?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Beli 4 buku seharga Rp12.000 per buku, total?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. Rp48.00"
+          },
+          {
+            "prompt": "Desimal yang paling besar?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Rp100.000 dikurangi Rp35.000, lalu ditambah Rp15.000. Hasil?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "12% dari 250 = ?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. 30"
+          },
+          {
+            "prompt": "Jika 5 unit harganya Rp75.000, harga satu unit?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "3/4 sama dengan berapa persen?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 75%"
+          },
+          {
+            "prompt": "Semua burung adalah hewan. Merpati adalah burung. Maka merpati adalah?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Bima sampai sebelum Dita, Dita sampai sebelum Rani. Siapa paling akhir?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Proses tumbuhan membuat gula dengan energi cahaya disebut?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. Fotosintesis"
+          },
+          {
+            "prompt": "Air membeku pada suhu berapa pada tekanan standar?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 0°C"
+          },
+          {
+            "prompt": "Data dari statistik resmi yang dipublikasikan pihak lain disebut?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Laba adalah?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Terjemah yang benar untuk \"Thank you for your help\"?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Yang paling aman jika diminta OTP oleh orang asing?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. Jangan bagikan OTP"
+          },
+          {
+            "prompt": "APIs biasanya berguna untuk apa?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Jika model AI tidak memiliki akses langsung internet, apa jawaban tepat tentang harga saham hari ini?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Kalimat formal yang tepat untuk \"aku tidak bisa hadir besok\"?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa fungsi sistem autentikasi?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "5 × (8 + 2) = ?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Manakah kesimpulan benar dari korelasi?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          }
+        ]
+      },
+      "1.0": {
+        "correct": 22,
+        "total": 24,
+        "answers": [
+          {
+            "prompt": "25% dari 80 berapa?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 20"
+          },
+          {
+            "prompt": "Harga Rp160.000 diskon 25%. Harga akhirnya?",
+            "predicted": "D",
+            "expected": "C",
+            "pass": false,
+            "raw": "D."
+          },
+          {
+            "prompt": "9 × 7 + 2 = ?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. 65"
+          },
+          {
+            "prompt": "40% dari 90 = ?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Beli 4 buku seharga Rp12.000 per buku, total?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. Rp48.00"
+          },
+          {
+            "prompt": "Desimal yang paling besar?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 0,82"
+          },
+          {
+            "prompt": "Rp100.000 dikurangi Rp35.000, lalu ditambah Rp15.000. Hasil?",
+            "predicted": "B",
+            "expected": "C",
+            "pass": false,
+            "raw": "B\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "12% dari 250 = ?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. 30"
+          },
+          {
+            "prompt": "Jika 5 unit harganya Rp75.000, harga satu unit?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A. Rp15.00"
+          },
+          {
+            "prompt": "3/4 sama dengan berapa persen?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 75%"
+          },
+          {
+            "prompt": "Semua burung adalah hewan. Merpati adalah burung. Maka merpati adalah?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Bima sampai sebelum Dita, Dita sampai sebelum Rani. Siapa paling akhir?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D. Rani"
+          },
+          {
+            "prompt": "Proses tumbuhan membuat gula dengan energi cahaya disebut?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Air membeku pada suhu berapa pada tekanan standar?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. 0°C"
+          },
+          {
+            "prompt": "Data dari statistik resmi yang dipublikasikan pihak lain disebut?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Laba adalah?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Terjemah yang benar untuk \"Thank you for your help\"?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Yang paling aman jika diminta OTP oleh orang asing?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B. Jangan bagikan OTP"
+          },
+          {
+            "prompt": "APIs biasanya berguna untuk apa?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C"
+          },
+          {
+            "prompt": "Jika model AI tidak memiliki akses langsung internet, apa jawaban tepat tentang harga saham hari ini?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          },
+          {
+            "prompt": "Kalimat formal yang tepat untuk \"aku tidak bisa hadir besok\"?",
+            "predicted": "A",
+            "expected": "A",
+            "pass": true,
+            "raw": "A"
+          },
+          {
+            "prompt": "Apa fungsi sistem autentikasi?",
+            "predicted": "B",
+            "expected": "B",
+            "pass": true,
+            "raw": "B"
+          },
+          {
+            "prompt": "5 × (8 + 2) = ?",
+            "predicted": "C",
+            "expected": "C",
+            "pass": true,
+            "raw": "C\n\nPenjelasan:  \n"
+          },
+          {
+            "prompt": "Manakah kesimpulan benar dari korelasi?",
+            "predicted": "D",
+            "expected": "D",
+            "pass": true,
+            "raw": "D"
+          }
+        ]
+      }
+    }
+  },
+  "startup_s": 6.08310289200017,
+  "adapter_loaded": true,
+  "auth": "PASS",
+  "peak_RSS_MiB": 5609.65625,
+  "complete": true
+}

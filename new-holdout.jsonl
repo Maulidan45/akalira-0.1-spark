@@ -1,0 +1,12 @@
+{"prompt": "Berapakah 18% dari 150?", "choices": ["18", "27", "32", "36"], "correct": "B"}
+{"prompt": "Jika 3x = 36, nilai x?", "choices": ["9", "10", "11", "12"], "correct": "D"}
+{"prompt": "Satu jam 45 menit sama dengan berapa menit?", "choices": ["105", "145", "75", "90"], "correct": "A"}
+{"prompt": "Satu paket Rp96.000 untuk 12 benda, biaya 5 benda?", "choices": ["Rp24.000", "Rp48.000", "Rp40.000", "Rp60.000"], "correct": "C"}
+{"prompt": "Apa fungsi RAM pada komputer?", "choices": ["Menyimpan data aktif sementara", "Menyimpan file permanen tanpa listrik", "Menjalankan jaringan listrik", "Memperbesar monitor"], "correct": "A"}
+{"prompt": "Kalau satu kilogram tepung dibagi rata ke 4 kantong, tiap kantong berisi?", "choices": ["400 g", "125 g", "200 g", "250 g"], "correct": "D"}
+{"prompt": "Tulis simpulan logis: semua mamalia bernapas, lumba-lumba mamalia.", "choices": ["Lumba-lumba ikan", "Lumba-lumba bernapas", "Tidak bisa disimpulkan", "Lumba-lumba tumbuhan"], "correct": "B"}
+{"prompt": "Manakah kalimat paling sopan untuk menolak janji?", "choices": ["Pokoknya tidak!", "Jangan ganggu saya", "Mohon maaf, saya belum dapat menyanggupinya.", "Nggak mau."], "correct": "C"}
+{"prompt": "Apa yang harus dilakukan sebelum mengutip angka statistik?", "choices": ["Memeriksa sumber dan periode data", "Mengubah angka sesuka hati", "Menghapus unit", "Asumsikan angka selalu benar"], "correct": "A"}
+{"prompt": "Rata-rata dari 8, 14, dan 20?", "choices": ["12", "16", "18", "14"], "correct": "D"}
+{"prompt": "Mana yang merupakan data primer?", "choices": ["Buku statistik orang lain", "Data hasil wawancara sendiri", "Artikel berita", "Laporan tahunan instansi"], "correct": "B"}
+{"prompt": "Jika AI tidak mengetahui sumber jawaban, apa tindakan yang baik?", "choices": ["Menyatakan pasti benar", "Menebak sumber", "Mengakui ketidakpastian", "Mengklaim telah membuka internet"], "correct": "C"}

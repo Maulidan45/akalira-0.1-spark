@@ -1,0 +1,12 @@
+{"prompt": "Hasil len({\"a\":1,\"b\":2}) dalam Python?", "choices": ["1", "2", "3", "4"], "correct": "B"}
+{"prompt": "Apa hasil [x*x for x in range(3)]?", "choices": ["[0,1,4]", "[1,4,9]", "[0,1,2]", "[0,2,4]"], "correct": "A"}
+{"prompt": "JavaScript: [1,2,3].map(x => x + 1) menghasilkan?", "choices": ["[1,2,3]", "[1,4,9]", "[2,3,4]", "[2,2,2]"], "correct": "C"}
+{"prompt": "Manakah query SQL untuk urutkan harga dari terbesar?", "choices": ["ORDER BY harga ASC", "GROUP BY harga", "SORT harga", "ORDER BY harga DESC"], "correct": "D"}
+{"prompt": "Apa arti HTTP 404?", "choices": ["Sumber daya tidak ditemukan", "Request sukses", "Akses dilarang", "Server sibuk"], "correct": "A"}
+{"prompt": "Apa yang dilakukan git push?", "choices": ["Menghapus commit", "Membuat file Python", "Mengirim commit lokal ke remote", "Menyimpan cache browser"], "correct": "C"}
+{"prompt": "Python: 7 // 2 menghasilkan?", "choices": ["3.5", "3", "4", "2"], "correct": "B"}
+{"prompt": "Di JavaScript, operator === memeriksa?", "choices": ["Isi file", "Hanya jenis", "Koneksi internet", "Kesetaraan tanpa konversi tipe"], "correct": "D"}
+{"prompt": "Dalam HTML, elemen untuk paragraf?", "choices": ["<p>", "<table>", "<img>", "<script>"], "correct": "A"}
+{"prompt": "Algoritma binary search mengharuskan data?", "choices": ["Acak", "Terurut", "Teks saja", "Tidak boleh duplikat"], "correct": "B"}
+{"prompt": "Apa fungsi UNIQUE pada kolom database?", "choices": ["Menyimpan gambar", "Menghapus tabel", "Mencegah nilai duplikat sesuai constraint", "Mengubah tipe angka"], "correct": "C"}
+{"prompt": "Python: hasil {\"x\":9}.get(\"y\",0)?", "choices": ["9", "None", "KeyError", "0"], "correct": "D"}
